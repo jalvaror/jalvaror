@@ -17,6 +17,22 @@ Estoy en etapa de aprendizaje constante: construyo proyectos para practicar, exp
 
 *Hi, I'm Alvaro — a junior software engineer from Colombia, learning by building and always looking for the next thing to improve.*
 
+---
+
+### Proyecto destacado · Featured project
+
+<div align="center">
+
+<a href="https://github.com/jalvaror/marea"><img src="https://raw.githubusercontent.com/jalvaror/marea/main/docs/capturas/cliente.png" width="680" alt="Marea: código de acceso, inicio, video y envío de archivos" /></a>
+
+</div>
+
+**[Marea](https://github.com/jalvaror/marea)**: una app para entregar videos, fotos y documentos en calidad original a clientes de marketing, con notas en el segundo exacto, aprobaciones y cobro. En desarrollo.
+
+*A mobile-first PWA for delivering original-quality media to marketing clients, with timestamped feedback, approvals and payment-gated downloads. In progress.*
+
+`JavaScript` · `Preact` · `Cloudflare Workers` · `SQLite` · `PWA`
+
 <div align="center">
 
 <sub>¡Gracias por pasar! · Thanks for stopping by!</sub>
